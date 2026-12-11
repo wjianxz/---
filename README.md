@@ -21,6 +21,15 @@ alpha_star_law_8B_v2 在本次评测覆盖的 8 个能力维度上均排名第�
 | LexEval | **73.82** | 59.09 | +14.73 分（+24.93%） | qwen3_for_law · 58.94 | +14.88 分（+25.25%） |
 | **两榜等权平均** | **64.61** | **51.73** | **+12.88 分（+24.90%）** | **qwen3_for_law · 51.46** | **+13.15 分（+25.55%）** |
 
+- 四个模型统一打开思考模式的条件下，alpha_star_law_8B_v2 在 LawBench 和 LexEval 较其他法律模型效果有一定提升。两款竞品开启思考后均有提分，LegalOne-8B 的收益更大。其 LawBench 提升 9.60 分，LexEval 提升 15.72 分。`qwen3_for_law` 两榜分别提升 5.44 分和 4.61 分。
+| 模型 | 思考模式 | LawBench | LexEval | 两榜等权平均 |
+| :--- | :---: | :---: | :---: | :---: |
+| **alpha_star_law_8B_v2** | 关 | **55.39** | **73.82** | **64.61** |
+| LegalOne-8B | 开 | 54.07 | 72.20 | 63.14 |
+| qwen3_for_law | 开 | 49.41 | 63.55 | 56.48 |
+| Qwen3-8B 基座 | 关 | 44.37 | 59.09 | 51.73 |
+| qwen3_for_law | 关 | 43.97 | 58.94 | 51.46 |
+| LegalOne-8B | 关 | 44.47 | 56.48 | 50.48 |
 - 更加详细的评测报告参考：[评测报告(下载后浏览器打开)](https://github.com/AlphaStarLaw/AlphaStarLaw/LegalKit-main/model_scores/dashboard.html)
 
 ## 简介
